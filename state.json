@@ -1834,46 +1834,6 @@
     "url": "https://findmestore.thinkr.jp/products/rim-300-0814",
     "available": false
   },
-  "10275628024056": {
-    "title": "【理芽】キービジュアルアクリルジオラマ／4th ONE-MAN LIVE「NEUROMANCE Ⅳ」OFFICIAL LIVE GOODS",
-    "url": "https://findmestore.thinkr.jp/products/rim-300-0813",
-    "available": false
-  },
-  "10275624681720": {
-    "title": "【理芽】タイポグラフィラバーバンド／4th ONE-MAN LIVE「NEUROMANCE Ⅳ」OFFICIAL LIVE GOODS",
-    "url": "https://findmestore.thinkr.jp/products/rim-300-0812",
-    "available": false
-  },
-  "10275622224120": {
-    "title": "【理芽】タイポグラフィフェイスタオル／4th ONE-MAN LIVE「NEUROMANCE Ⅳ」OFFICIAL LIVE GOODS",
-    "url": "https://findmestore.thinkr.jp/products/rim-300-0811",
-    "available": false
-  },
-  "10275618357496": {
-    "title": "【理芽】フードタオル UBIK ver.／4th ONE-MAN LIVE「NEUROMANCE Ⅳ」OFFICIAL LIVE GOODS",
-    "url": "https://findmestore.thinkr.jp/products/rim-300-0810",
-    "available": false
-  },
-  "10275609837816": {
-    "title": "【理芽】キービジュアルTシャツ／4th ONE-MAN LIVE「NEUROMANCE Ⅳ」OFFICIAL LIVE GOODS",
-    "url": "https://findmestore.thinkr.jp/products/rim-300-0807",
-    "available": false
-  },
-  "10275597779192": {
-    "title": "【理芽】ジップアップフーディ／4th ONE-MAN LIVE「NEUROMANCE Ⅳ」OFFICIAL LIVE GOODS",
-    "url": "https://findmestore.thinkr.jp/products/rim-300-0805",
-    "available": false
-  },
-  "10275591028984": {
-    "title": "【理芽】キービジュアルペンライト／4th ONE-MAN LIVE「NEUROMANCE Ⅳ」OFFICIAL LIVE GOODS",
-    "url": "https://findmestore.thinkr.jp/products/rim-300-0804",
-    "available": false
-  },
-  "10275515203832": {
-    "title": "【理芽】「NEUROMANCE Ⅳ」ライブパンフレット／4th ONE-MAN LIVE「NEUROMANCE Ⅳ」OFFICIAL LIVE GOODS",
-    "url": "https://findmestore.thinkr.jp/products/rim-300-0803",
-    "available": false
-  },
   "10275512156408": {
     "title": "【春猿火】ランダム缶バッジ／4th ONE-MAN LIVE「UNITY - Our Resonance -」OFFICIAL LIVE GOODS",
     "url": "https://findmestore.thinkr.jp/products/har-300-0195",
@@ -2972,12 +2932,12 @@
   "9322847961336": {
     "title": "【明透】ミニキャラグッズセット 明透 ver.／acoustic arrange live「Holy Night LIVE」OFFICIAL GOODS",
     "url": "https://findmestore.thinkr.jp/products/5sk-300-0702",
-    "available": false
+    "available": true
   },
   "9322844258552": {
     "title": "【明透・琶舞】タペストリー（KV）／acoustic arrange live「Holy Night LIVE」OFFICIAL GOODS",
     "url": "https://findmestore.thinkr.jp/products/5sk-300-0701",
-    "available": false
+    "available": true
   },
   "9322843767032": {
     "title": "【琶舞】フローティング アクリルキーホルダー 琶舞 ver.／acoustic arrange live「Holy Night LIVE」OFFICIAL GOODS",
@@ -3007,12 +2967,12 @@
   "9322823352568": {
     "title": "【明透】オリジナル ジップアップパーカー 明透 ver.／acoustic arrange live「Holy Night LIVE」OFFICIAL GOODS",
     "url": "https://findmestore.thinkr.jp/products/5sk-300-0693",
-    "available": false
+    "available": true
   },
   "9322822271224": {
     "title": "【明透・琶舞】アクリルスタンド Holy Night LIVE ver.／acoustic arrange live「Holy Night LIVE」OFFICIAL GOODS",
     "url": "https://findmestore.thinkr.jp/products/5sk-300-0692",
-    "available": false
+    "available": true
   },
   "9322816110840": {
     "title": "【明透・琶舞】オリジナルオードトワレ（明透 ver.／琶舞 ver. 2個セット）／acoustic arrange live「Holy Night LIVE」OFFICIAL GOODS",
@@ -3022,7 +2982,7 @@
   "9253045829880": {
     "title": "【琶舞】額装アート／streaming cover live「Dark Night LIVE」",
     "url": "https://findmestore.thinkr.jp/products/5sk-300-0661",
-    "available": false
+    "available": true
   },
   "9253045666040": {
     "title": "【琶舞】アロマキャンドル Produced by BEMA／streaming cover live「Dark Night LIVE」",
@@ -3167,7 +3127,7 @@
   "9322847142136": {
     "title": "【明透・琶舞】ランダムブロマイド（3枚入り）／acoustic arrange live「Holy Night LIVE」OFFICIAL GOODS",
     "url": "https://findmestore.thinkr.jp/products/5sk-300-0704",
-    "available": false
+    "available": true
   },
   "9253046026488": {
     "title": "【琶舞】2連アクリルキーホルダー／streaming cover live「Dark Night LIVE」",
@@ -3182,7 +3142,7 @@
   "9253043896568": {
     "title": "【琶舞】フレーム付きアクリルスタンド／streaming cover live「Dark Night LIVE」",
     "url": "https://findmestore.thinkr.jp/products/5sk-300-0657",
-    "available": false
+    "available": true
   },
   "9884621013240": {
     "title": "【Guiano】ステッカーセット／Split Tour 2026 ―私の心に、あなたがいた― OFFICIAL GOODS",
@@ -6062,7 +6022,7 @@
   "8889409995000": {
     "title": "【明透】衣装メタルチャーム 明透／コミックマーケット105出展記念グッズ",
     "url": "https://findmestore.thinkr.jp/products/5sk-300-0404",
-    "available": false
+    "available": true
   },
   "8889378570488": {
     "title": "【ヰ世界情緒】衣装メタルチャーム ヰ世界情緒／コミックマーケット105出展記念グッズ",
@@ -6722,7 +6682,7 @@
   "8719337259256": {
     "title": "【明透】ランダム缶バッジ（全11種）／2nd Album「ray of hope」＆ memorial goods",
     "url": "https://findmestore.thinkr.jp/products/5sk-300-0358",
-    "available": false
+    "available": true
   },
   "9343812239608": {
     "title": "【神椿TCG】ランダムVOLトークン 少女革命計画 ver.／KAMITSUBAKI CARD GAME ブースターパック第5弾 ＆ OFFICIAL GOODS",
@@ -9437,7 +9397,7 @@
   "9038737735928": {
     "title": "【明透】ラインソックス／2nd ONE-MAN LIVE「BIRTH」& 4周年記念イベント「さまーすくーる ASCHOOL!」official goods",
     "url": "https://findmestore.thinkr.jp/products/5sk-300-0536",
-    "available": false
+    "available": true
   },
   "9038734229752": {
     "title": "【明透】ラバーカードケース／2nd ONE-MAN LIVE「BIRTH」& 4周年記念イベント「さまーすくーる ASCHOOL!」official goods",
